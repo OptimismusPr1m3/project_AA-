@@ -4,36 +4,13 @@
     <div class="section-label">Was wir spielen</div>
     <h2 class="section-title" id="repertoire-title">Repertoire</h2>
     <ul class="rep-grid">
-      <li class="rep-item">
-        <div class="rep-num" aria-hidden="true">01</div>
-        <h3 class="rep-name">Klassik</h3>
-        <p class="rep-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima fuga inventore eos, aliquam reiciendis quasi!</p>
-      </li>
-      <li class="rep-item">
-        <div class="rep-num" aria-hidden="true">02</div>
-        <h3 class="rep-name">Renaissance &amp; Barock</h3>
-        <p class="rep-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima fuga inventore eos, aliquam reiciendis quasi!</p>
-      </li>
-      <li class="rep-item">
-        <div class="rep-num" aria-hidden="true">03</div>
-        <h3 class="rep-name">Jazz &amp; Swing</h3>
-        <p class="rep-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima fuga inventore eos, aliquam reiciendis quasi!</p>
-      </li>
-      <li class="rep-item">
-        <div class="rep-num" aria-hidden="true">04</div>
-        <h3 class="rep-name">Film &amp; Musical</h3>
-        <p class="rep-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima fuga inventore eos, aliquam reiciendis quasi!</p>
-      </li>
-      <li class="rep-item">
-        <div class="rep-num" aria-hidden="true">05</div>
-        <h3 class="rep-name">Pop &amp; Crossover</h3>
-        <p class="rep-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima fuga inventore eos, aliquam reiciendis quasi!</p>
-      </li>
-      <li class="rep-item">
-        <div class="rep-num" aria-hidden="true">06</div>
-        <h3 class="rep-name">Maßgeschneidert</h3>
-        <p class="rep-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima fuga inventore eos, aliquam reiciendis quasi!</p>
-      </li>
+      @for (cat of categories; track cat.name; let i = $index) {
+        <li class="rep-item">
+          <div class="rep-num" aria-hidden="true">{{ (i + 1).toString().padStart(2, '0') }}</div>
+          <h3 class="rep-name">{{ cat.name }}</h3>
+          <p class="rep-desc">{{ cat.description }}</p>
+        </li>
+      }
     </ul>
   </div>
 </section>
