@@ -23,16 +23,6 @@ export class Appointments {
   private readonly isBrowser: boolean;
   readonly appointments: Appointment[] = [
     {
-      day: '05',
-      month: 'Dez',
-      year: '2026',
-      datetime: '2026-12-05',
-      time: '11:00',
-      title: 'Nikolausmarkt-Konzert',
-      location: 'Gutshaus von Bismarck Braunsroda',
-      type: 'Konzert',
-    },
-    {
       day: '19',
       month: 'Dez',
       year: '2026',

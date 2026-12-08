@@ -57,14 +57,13 @@
   justify-content: center;
   transition: border-color 0.3s, box-shadow 0.3s;
 
-  svg {
+  img {
     display: block;
-    width: 36px;
-    height: 36px;
-    color: var(--gold-light);
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
     filter: drop-shadow(0 0 4px rgba(200, 150, 62, 0.35));
-    transition: color 0.3s, filter 0.3s;
-    overflow: visible;
+    transition: filter 0.3s, transform 0.3s;
   }
 }
 
@@ -72,9 +71,9 @@
   border-color: rgba(200, 150, 62, 0.5);
   box-shadow: 0 0 18px rgba(200, 150, 62, 0.12);
 
-  svg {
-    color: var(--gold-pale);
-    filter: drop-shadow(0 0 8px rgba(232, 185, 106, 0.6));
+  img {
+    filter: drop-shadow(0 0 8px rgba(232, 185, 106, 0.6)) brightness(1.08);
+    transform: scale(1.06);
   }
 }
 
